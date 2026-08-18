@@ -1,0 +1,6 @@
+node_modules
+.next
+public/big.jpg
+*.log
+.hung
+tsconfig.tsbuildinfo
